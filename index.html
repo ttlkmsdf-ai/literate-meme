@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ЛУЧШЕМУ БРАДУ ОТ ДЭНА</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <main class="app" id="app">
+      <section class="hero panel" data-tilt>
+        <p class="eyebrow">Серая элита мемов • подарочная открытка</p>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="micro-copy">Для того самого брада, который всегда на массе и на вайбе</p>
+            <h1 class="title">ЛУЧШЕМУ БРАДУ<br />ОТ ДЭНА</h1>
+            <p class="subtitle">
+              Мемасная праздничная открытка с энергией зала, лютым братским респектом
+              и серым стилем, как будто luxury edit встретил gym-core.
+            </p>
+
+            <div class="actions">
+              <button class="magnetic-button primary" id="mode-button" type="button">
+                Врубить турбо-режим
+              </button>
+              <button class="magnetic-button secondary" id="quote-button" type="button">
+                Дай ещё панчлайн
+              </button>
+            </div>
+
+            <p class="status" id="status" aria-live="polite">
+              Наведи мышкой: сайт двигается вместе с тобой.
+            </p>
+          </div>
+
+          <div class="hero-stage">
+            <div class="bro-card stage-card" data-tilt>
+              <span class="chip">BRO ENERGY</span>
+              <h2>Режим: абсолютный красавчик</h2>
+              <p id="quote-output">
+                Брад, сегодня твой день. Даже гантели в зале будто шепчут: "легенда пришла".
+              </p>
+              <div class="meter">
+                <div class="meter-fill" id="meter-fill"></div>
+              </div>
+              <div class="meter-labels">
+                <span>Обычный</span>
+                <span>Машина</span>
+                <span>Миф</span>
+              </div>
+            </div>
+
+            <div class="floating-badges">
+              <div class="badge">Mellstroy energy</div>
+              <div class="badge">Yeah Buddy mode</div>
+              <div class="badge">Tren Twins aura</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="meme-wall">
+        <article class="meme-card panel" data-tilt>
+          <span class="card-kicker">Мем-кодекс</span>
+          <h3>Смех + масса</h3>
+          <p>
+            Здесь всё на грани между подарочной открыткой и клипом про братскую мощь:
+            хром, графит, бликующий свет и фразы, которые хочется кидать в чат без паузы.
+          </p>
+        </article>
+
+        <article class="meme-card panel accent" data-tilt>
+          <span class="card-kicker">Легендарный состав</span>
+          <h3>Отсылки в тему</h3>
+          <p>
+            Mellstroy вайб, Ronnie Coleman настрой, Tren Twins интенсивность. Не копия
+            кого-то, а твой собственный братский супермикс.
+          </p>
+        </article>
+
+        <article class="meme-card panel" data-tilt>
+          <span class="card-kicker">Подпись</span>
+          <h3>От кого это всё</h3>
+          <p>
+            Создатель: <strong>Данил</strong><br />
+            Подпись: <strong>от Дэнчика</strong>
+          </p>
+        </article>
+      </section>
+
+      <section class="arena panel" data-tilt>
+        <div>
+          <p class="section-label">Нереально классное</p>
+          <h2>Курсор будит весь сайт</h2>
+          <p class="arena-text">
+            Фон, карточки, блики и кнопки реагируют на мышку. А специальный режим
+            включает киношный свет, драматичный грид и новый уровень мемности.
+          </p>
+        </div>
+
+        <div class="arena-board" id="arena-board">
+          <div class="board-line">ЛУЧШИЙ БРАД</div>
+          <div class="board-line">HYPER EDIT</div>
+          <div class="board-line">GRAY SUPREMACY</div>
+          <div class="board-line">BULKING LEGEND</div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Сделано для брада с характером. Автор: Данил. От: Дэнчика.</p>
+      </footer>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
